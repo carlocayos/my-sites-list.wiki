@@ -1,5 +1,7 @@
 # School
 
+Important links and articles for Georgia Tech OMSCS.
+
 ## CS6200 Graduate Intro to Operating Systems
 
 ## CS6210 Computer Networks
