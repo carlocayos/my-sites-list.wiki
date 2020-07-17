@@ -2,7 +2,6 @@
 
 ## Table of Contents
 **[Web Development](#web-development)**<br>
-**[Web Development](#vue-js)**<br>
 **[Vue JS](#vue-js)**<br>
 **[Go](#go)**<br>
 
