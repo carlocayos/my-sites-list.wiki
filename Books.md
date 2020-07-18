@@ -8,9 +8,9 @@ https://www.goodreads.com/user/show/95878278-carlo-cayos
 
 ### In Queue (by order)
 * [Do The Work](https://sivers.org/book/DoTheWork) - Audible
+* [Life 3.0 - by Max Tegmark](https://sivers.org/book/Life30) - Paperback
 * [Thinking Fast and Slow](https://sivers.org/book/ThinkingFastAndSlow) - Paperback
 * [E-Myth Revisited - by Michael Gerber](https://sivers.org/book/EMythRevisited)
-* [Life 3.0 - by Max Tegmark](https://sivers.org/book/Life30)
 * [Atomic Habits - by James Clear](https://sivers.org/book/AtomicHabits)
 * [A Guide to the Good Life: The Ancient Art of Stoic Joy - by William Irvine](https://sivers.org/book/StoicJoy)
 * [Ego is the Enemy](https://sivers.org/book/EgoEnemy)
