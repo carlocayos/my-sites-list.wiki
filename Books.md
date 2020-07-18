@@ -1,11 +1,7 @@
-# School
+# Books
 
-Important links and articles for Georgia Tech OMSCS.
+My Reading List.
 
-## CS6200 Graduate Intro to Operating Systems
+* https://sivers.org/book<br>
+Book reviews from Derek Sivers
 
-## CS6210 Computer Networks
-
-## CS6250 Advanced Operating Systems
-
-## CS7638 Artificial Intelligence for Robotics
