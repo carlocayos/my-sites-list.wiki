@@ -1,6 +1,6 @@
-# Books
+# Non-Tech Books
 
-Read at least 1 non-tech book or audiobook per month, aim for 2.
+Expand your mind. Read at least 1 non-tech book OR audiobook per month.
 
 ## My Reading List
 
