@@ -12,7 +12,8 @@
 - [Georgia Tech CS7642 Reinforcement Learning](https://omscs.gatech.edu/cs-7642-reinforcement-learning-course-videos)
 
 ### Books and Papers
-- Reinforcement Learning by Sutton and Barto (RL bible, read it 3 times)
+- [Reinforcement Learning by Sutton and Barto](http://www.incompleteideas.net/book/the-book-2nd.html)
+> - This is "The" RL bible, read it at least 3 times.
 
 ### Libraries and Platforms
 - [OpenAI Gym](http://gym.openai.com/)
