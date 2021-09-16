@@ -14,6 +14,7 @@
 ### Books and Papers
 - [Reinforcement Learning by Sutton and Barto](http://www.incompleteideas.net/book/the-book-2nd.html)
   - This is "The" RL bible, read it at least 3 times.
+- [A Generalized Reinforcement-Learning Model: Convergence and Applications by Littman and Szepesvari (1996)](https://static.us.edusercontent.com/files/XM4ZB7BKwlb9iJtkTKv1fJ8Y)
 
 ### Libraries and Platforms
 - [OpenAI Gym](http://gym.openai.com/)
