@@ -13,7 +13,7 @@
 
 ### Books and Papers
 - [Reinforcement Learning by Sutton and Barto](http://www.incompleteideas.net/book/the-book-2nd.html)
-> - This is "The" RL bible, read it at least 3 times.
+  - This is "The" RL bible, read it at least 3 times.
 
 ### Libraries and Platforms
 - [OpenAI Gym](http://gym.openai.com/)
