@@ -1,14 +1,29 @@
+# Artificial Intelligence for Robotics
+AI for Robotics. Probabilistic inference, planning and search, localization, tracking, mapping and control with a focus on robotics.
+
+- [Gerogia Tech CS7638: Artificial Intelligence for Robotics](https://omscs.gatech.edu/cs-7638-artificial-intelligence-robotics)
+- [Udacity Aritfical Intelligence for Robotics](https://classroom.udacity.com/courses/cs373)
+- Notes about algorithms
+  - Kalman Filter
+  - Particle Filter
+  - PID
+  - A* search
+  - SLAM (Simultaneous Localization and Mapping)
+
 # Machine Learning and AI
+Notes and resources in Academic Level.
 
 ## Supervised Learning
+TODO<carlo>
 
 ## Unsupervised Learning
+TODO<carlo>
 
 ## Reinforcement Learning
 
 ### Online Lectures
-- [David Silver Introduction to Reinforcement Learning](https://www.youtube.com/playlist?list=PLqYmG7hTraZDM-OYHWgPebj2MfCFzFObQ)
-- [DeepMind Reinforcement Learning Series 2021 ](https://deepmind.com/learning-resources/reinforcement-learning-series-2021)
+- ⭐ [David Silver Introduction to Reinforcement Learning](https://www.youtube.com/playlist?list=PLqYmG7hTraZDM-OYHWgPebj2MfCFzFObQ)
+- ⭐ [DeepMind Reinforcement Learning Series 2021 ](https://deepmind.com/learning-resources/reinforcement-learning-series-2021)
 - [Georgia Tech CS7642 Reinforcement Learning](https://omscs.gatech.edu/cs-7642-reinforcement-learning-course-videos)
 
 ### Books and Papers
@@ -16,7 +31,26 @@
   - This is "The" RL bible, read it at least 3 times.
 - [A Generalized Reinforcement-Learning Model: Convergence and Applications by Littman and Szepesvari (1996)](https://static.us.edusercontent.com/files/XM4ZB7BKwlb9iJtkTKv1fJ8Y)
 
-### Libraries and Platforms
-- [OpenAI Gym](http://gym.openai.com/)
-
 ## Deep Learning
+
+# Applied AI / ML
+AI/ML in practice. Cloud, AutoML, DevOps, Programming, Data Engineering, Books, and Resources.
+
+## Books
+- ⭐ Hands-on Machine Learning with Scikit-Learn, Keras, and Tensorflow
+
+## Libraries and Platforms
+- [Jupyter - interactive computational notebook](https://jupyter.org/)
+- [Google Collab - Jupyter notebook in the cloud](https://colab.research.google.com/)
+- [Tensorflow](https://www.tensorflow.org/)
+- [PyTorch](https://pytorch.org/)
+- [Keras - Python Deep Learning API](https://keras.io/)
+- [Scikit-learn - machine learning library](https://scikit-learn.org)
+- [Pandas - for data analysis and manipuation](https://pandas.pydata.org/)
+- [Numpy - Python package for scientific computing](https://numpy.org/)
+- [OpenAI Gym for *Reinforcement Learning*](http://gym.openai.com/)
+
+## Data Visualization
+- [Matplotlib - library for creating static, animated, and interactive visualizations in Python](https://github.com/matplotlib/matplotlib)
+- [Plotly - graphing library for Python](https://github.com/plotly/plotly.py)
+- [Dash - made by Plotly, web interface built on top of Plotly](https://github.com/plotly/dash)
