@@ -3,7 +3,7 @@ AI for Robotics. Probabilistic inference, planning and search, localization, tra
 
 - [Gerogia Tech CS7638: Artificial Intelligence for Robotics](https://omscs.gatech.edu/cs-7638-artificial-intelligence-robotics)
 - [Udacity Aritfical Intelligence for Robotics](https://classroom.udacity.com/courses/cs373)
-- Notes about algorithms
+- Used Algorithms
   - Kalman Filter
   - Particle Filter
   - PID
