@@ -58,3 +58,4 @@ AI/ML in practice. Cloud, AutoML, DevOps, Programming, Data Engineering, Books, 
 - [Matplotlib - library for creating static, animated, and interactive visualizations in Python](https://github.com/matplotlib/matplotlib)
 - [Plotly - graphing library for Python](https://github.com/plotly/plotly.py)
 - [Dash - made by Plotly, web interface built on top of Plotly](https://github.com/plotly/dash)
+- [Seaborn - Seaborn is a Python data visualization library based on matplotlib](https://seaborn.pydata.org/)
