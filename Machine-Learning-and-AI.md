@@ -59,3 +59,4 @@ AI/ML in practice. Cloud, AutoML, DevOps, Programming, Data Engineering, Books, 
 - [Plotly - graphing library for Python](https://github.com/plotly/plotly.py)
 - [Dash - made by Plotly, web interface built on top of Plotly](https://github.com/plotly/dash)
 - [Seaborn - Seaborn is a Python data visualization library based on matplotlib](https://seaborn.pydata.org/)
+- [Tableau - public version but limited use](https://public.tableau.com/en-us/s/)
