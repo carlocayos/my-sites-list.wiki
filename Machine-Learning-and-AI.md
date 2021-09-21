@@ -38,6 +38,7 @@ AI/ML in practice. Cloud, AutoML, DevOps, Programming, Data Engineering, Books, 
 
 ## Books
 - ⭐ Hands-on Machine Learning with Scikit-Learn, Keras, and Tensorflow
+- ⭐ [Storytelling with Data: A Data Visualization Guide for Business Professionals](https://learning.oreilly.com/library/view/storytelling-with-data/9781119002253/)
 
 ## Libraries and Platforms
 - [Jupyter - interactive computational notebook](https://jupyter.org/)
