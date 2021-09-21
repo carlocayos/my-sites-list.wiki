@@ -14,6 +14,7 @@ AI for Robotics. Probabilistic inference, planning and search, localization, tra
 Notes and resources in Academic Level.
 
 - ⭐ [Machine Learning by Tom Mitchell (**Main Text Book**)](http://www.cs.cmu.edu/~tom/mlbook.html)
+- ⭐ [Artificial Intelligence: A Modern Approach, 4th US ed.](http://aima.cs.berkeley.edu/)
 
 ## Supervised Learning
 TODO<carlo>
