@@ -32,6 +32,7 @@ TODO<carlo>
 - [A Generalized Reinforcement-Learning Model: Convergence and Applications by Littman and Szepesvari (1996)](https://static.us.edusercontent.com/files/XM4ZB7BKwlb9iJtkTKv1fJ8Y)
 
 ## Deep Learning
+TODO<carlo>
 
 # Applied AI / ML
 AI/ML in practice. Cloud, AutoML, DevOps, Programming, Data Engineering, Books, and Resources.
