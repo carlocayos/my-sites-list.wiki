@@ -13,8 +13,7 @@ AI for Robotics. Probabilistic inference, planning and search, localization, tra
 # Machine Learning and AI
 Notes and resources in Academic Level.
 
-**Main Text Book**
-* ⭐ [Machine Learning by Tom Mitchell](http://www.cs.cmu.edu/~tom/mlbook.html)
+- ⭐ [Machine Learning by Tom Mitchell (**Main Text Book**)](http://www.cs.cmu.edu/~tom/mlbook.html)
 
 ## Supervised Learning
 TODO<carlo>
