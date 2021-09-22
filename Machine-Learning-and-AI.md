@@ -61,3 +61,19 @@ AI/ML in practice. Cloud, AutoML, DevOps, Programming, Data Engineering, Books, 
 - [Dash - made by Plotly, web interface built on top of Plotly](https://github.com/plotly/dash)
 - [Seaborn - Seaborn is a Python data visualization library based on matplotlib](https://seaborn.pydata.org/)
 - [Tableau - public version but limited use](https://public.tableau.com/en-us/s/)
+
+## AutoML
+Start here for the [AutoML Tools summary](https://www.kaggle.com/rohanrao/automl-tutorial-tps-september-2021)
+
+- [H2O AutoML](https://www.h2o.ai/products/h2o-automl/)
+- [AutoGluon](https://auto.gluon.ai/stable/index.html)
+- [AutoKeras](https://github.com/keras-team/autokeras)
+- [Auto-PyTorch](https://github.com/automl/Auto-PyTorch)
+- [Auto-sklearn](https://automl.github.io/auto-sklearn/master/)
+- [EvalML](https://evalml.alteryx.com/en/stable/)
+- [FLAML](https://microsoft.github.io/FLAML/)
+- [LightAutoML](https://github.com/sberbank-ai-lab/LightAutoML)
+- [MLJAR](https://mljar.com/)
+- [PyCaret](https://pycaret.org/automl/)
+- [TPOT](http://epistasislab.github.io/tpot/)
+- [Hugging Face](https://huggingface.co/autonlp)
