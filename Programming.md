@@ -2,14 +2,18 @@
 
 ## Table of Contents
 **[Web Development](#web-development)**<br>
-**[Vue JS](#vue-js)**<br>
+**[React](#react)**<br>
+**[React Native](#react-native)**<br>
 **[Go](#go)**<br>
 
 ## Web Development
 List of sites and references for web development
 
-## Vue JS
-List of Vue JS sites and references
+## React
+List of React sites and references
+
+## React Native
+List of React Native sites and references
 
 ## Go
 List of Go sites and references
