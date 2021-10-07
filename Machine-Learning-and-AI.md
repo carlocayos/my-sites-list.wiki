@@ -35,6 +35,9 @@ TODO<carlo>
 - ⭐ [Grokking Deep Reinforcement Learning](https://learning.oreilly.com/library/view/grokking-deep-reinforcement/9781617295454/)
 - [A Generalized Reinforcement-Learning Model: Convergence and Applications by Littman and Szepesvari (1996)](https://static.us.edusercontent.com/files/XM4ZB7BKwlb9iJtkTKv1fJ8Y)
 
+### Awesome RL
+- ⭐ [Awesome Reinforcement Learning](https://github.com/aikorea/awesome-rl)
+
 ## Deep Learning
 - ⭐ [Deep Learning, by Ian Goodfellow and Yoshua Bengio and Aaron Courville, MIT Press](https://www.deeplearningbook.org/)
 
