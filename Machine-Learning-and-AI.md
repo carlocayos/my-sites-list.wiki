@@ -33,6 +33,7 @@ TODO<carlo>
 - ⭐ [Reinforcement Learning by Sutton and Barto](http://www.incompleteideas.net/book/the-book-2nd.html)
   - This is "The" RL bible, read it at least 3 times.
 - ⭐ [Grokking Deep Reinforcement Learning](https://learning.oreilly.com/library/view/grokking-deep-reinforcement/9781617295454/)
+  - [Github Codes](https://github.com/mimoralea/gdrl)
 - [A Generalized Reinforcement-Learning Model: Convergence and Applications by Littman and Szepesvari (1996)](https://static.us.edusercontent.com/files/XM4ZB7BKwlb9iJtkTKv1fJ8Y)
 
 ### Awesome RL
