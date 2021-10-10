@@ -36,8 +36,9 @@ TODO<carlo>
   - [Github Codes](https://github.com/mimoralea/gdrl)
 - [A Generalized Reinforcement-Learning Model: Convergence and Applications by Littman and Szepesvari (1996)](https://static.us.edusercontent.com/files/XM4ZB7BKwlb9iJtkTKv1fJ8Y)
 
-### Awesome RL
+### Other RL Links
 - ⭐ [Awesome Reinforcement Learning](https://github.com/aikorea/awesome-rl)
+- ⭐ [Reinforcement Learning for Fun](https://reinforcement-learning4.fun)
 
 ## Deep Learning
 - ⭐ [Deep Learning, by Ian Goodfellow and Yoshua Bengio and Aaron Courville, MIT Press](https://www.deeplearningbook.org/)
