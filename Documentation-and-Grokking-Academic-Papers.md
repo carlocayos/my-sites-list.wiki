@@ -5,6 +5,8 @@
 * [Pandoc - universal document converter](https://pandoc.org/index.html)
 * [Hugo Learn Theme](https://github.com/matcornic/hugo-theme-learn)
   * [Sample - CS6250 CN OMSCS Student Notes](http://omsnotes.com/6250/)
+* [Wowchemy - academic website builder](https://wowchemy.com/)
+  * [Sample from my Reinforcement Learning TA](http://knigge.us/jake/)
 
 # Academic Papers
 ## How to Read
