@@ -43,6 +43,17 @@ TODO<carlo>
 ## Deep Learning
 - ⭐ [Deep Learning, by Ian Goodfellow and Yoshua Bengio and Aaron Courville, MIT Press](https://www.deeplearningbook.org/)
 
+### Neural Network
+- [Deep Learning Vs Neural Networks – What’s The Difference?](https://bernardmarr.com/deep-learning-vs-neural-networks-whats-the-difference/)
+- [Neural Networks Playlist from StatQuest](https://www.youtube.com/watch?v=CqOfi41LfDw&list=PLblh5JKOoLUIxGDQs4LFFD--41Vzf-ME1)
+- [Andrew Ng Deep Learning](https://www.youtube.com/watch?v=CS4cs9xVecg&list=PLkDaE6sCZn6Ec-XTbcX1uRg2_u4xOEky0)
+- [But what is a neural network? | Chapter 1, Deep learning](https://www.youtube.com/watch?v=aircAruvnKk&list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi)
+- [How to choose best Activation Function for you model](https://medium.com/@siddharth654choudhary/how-to-choose-best-activation-function-for-you-model-8af90557245b)
+
+## General
+Used across all ML categories
+- [Loss Functions -when to use which one](https://towardsdatascience.com/loss-functions-when-to-use-which-one-718ebad36e0)
+
 # Applied AI / ML
 AI/ML in practice. Cloud, AutoML, DevOps, Programming, Data Engineering, Books, and Resources.
 
