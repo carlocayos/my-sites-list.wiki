@@ -41,6 +41,7 @@ TODO<carlo>
 ### Other RL Links
 - ⭐ [Awesome Reinforcement Learning](https://github.com/aikorea/awesome-rl)
 - ⭐ [Reinforcement Learning for Fun](https://reinforcement-learning4.fun)
+- [Quora answer: Difference between V(s) and Q(s,a)](https://qr.ae/pGVcxF)
 
 ## Deep Learning
 - ⭐ [Deep Learning, by Ian Goodfellow and Yoshua Bengio and Aaron Courville, MIT Press](https://www.deeplearningbook.org/)
