@@ -35,6 +35,8 @@ TODO<carlo>
 - ⭐ [Grokking Deep Reinforcement Learning](https://learning.oreilly.com/library/view/grokking-deep-reinforcement/9781617295454/)
   - [Github Codes](https://github.com/mimoralea/gdrl)
 - [A Generalized Reinforcement-Learning Model: Convergence and Applications by Littman and Szepesvari (1996)](https://static.us.edusercontent.com/files/XM4ZB7BKwlb9iJtkTKv1fJ8Y)
+- ⭐ [Original DQN Paper](https://arxiv.org/pdf/1312.5602v1.pdf)
+  - [DQN Papers with code](https://paperswithcode.com/method/dqn)
 
 ### Other RL Links
 - ⭐ [Awesome Reinforcement Learning](https://github.com/aikorea/awesome-rl)
@@ -43,9 +45,6 @@ TODO<carlo>
 ## Deep Learning
 - ⭐ [Deep Learning, by Ian Goodfellow and Yoshua Bengio and Aaron Courville, MIT Press](https://www.deeplearningbook.org/)
 
-### Papers
-- ⭐ [Original DQN Paper](https://arxiv.org/pdf/1312.5602v1.pdf)
-  - [DQN Papers with code](https://paperswithcode.com/method/dqn)
 ### Neural Network
 - [Deep Learning Vs Neural Networks – What’s The Difference?](https://bernardmarr.com/deep-learning-vs-neural-networks-whats-the-difference/)
 - [Neural Networks Playlist from StatQuest](https://www.youtube.com/watch?v=CqOfi41LfDw&list=PLblh5JKOoLUIxGDQs4LFFD--41Vzf-ME1)
