@@ -51,11 +51,21 @@ TODO<carlo>
   - [Deep Learning for Codes with fastai and PyTorch - course](https://course.fast.ai/)
   - [The fastai book - Jupyter notebooks](https://github.com/fastai/fastbook)
 
-### DQN (Deep Q Networks)
+### ⭐ DQN (Deep Q Networks)
 I like DQN, so it has its own section.
-- ⭐ [Reinforcement Learning Explained Visually (Part 5): Deep Q Networks, step-by-step](https://towardsdatascience.com/reinforcement-learning-explained-visually-part-5-deep-q-networks-step-by-step-5a5317197f4b)
+- [Reinforcement Learning Explained Visually (Part 5): Deep Q Networks, step-by-step](https://towardsdatascience.com/reinforcement-learning-explained-visually-part-5-deep-q-networks-step-by-step-5a5317197f4b)
 
-### DQN (Deep Q Networks)
+### ⭐ Open Ended Learning
+- [DeepMind- Open-Ended Learning Leads to Generally Capable Agents](https://deepmind.com/research/publications/2021/open-ended-learning-leads-to-generally-capable-agents)
+- [Generally capable agents emerge from open-ended play](https://deepmind.com/blog/article/generally-capable-agents-emerge-from-open-ended-play)
+- [Open-Ended Learning Leads to Generally Capable Agents - paper 42MB](https://arxiv.org/pdf/2107.12808.pdf)
+
+
+### DeepMind
+Resources from DeepMind
+- [DeepMind Github Repo](https://github.com/deepmind?q=&type=&language=&sort=)
+  - [DeepMind Research](https://github.com/deepmind/deepmind-research)
+
 ### Neural Network Notes
 - [Deep Learning Vs Neural Networks – What’s The Difference?](https://bernardmarr.com/deep-learning-vs-neural-networks-whats-the-difference/)
 - [Neural Networks Playlist from StatQuest](https://www.youtube.com/watch?v=CqOfi41LfDw&list=PLblh5JKOoLUIxGDQs4LFFD--41Vzf-ME1)
@@ -84,6 +94,10 @@ AI/ML in practice. Cloud, AutoML, DevOps, Programming, Data Engineering, Books, 
 - [Pandas - for data analysis and manipuation](https://pandas.pydata.org/)
 - [Numpy - Python package for scientific computing](https://numpy.org/)
 - [OpenAI Gym for *Reinforcement Learning*](http://gym.openai.com/)
+- [MuJoCo Advanced Physics Simulation](https://mujoco.org/)
+  - [MuJoCo download](https://mujoco.org/download)
+  - [MuJoCo Github](https://github.com/deepmind/mujoco)
+  - [DeepMind MuJoCo blog - Opening up a physics simulator for robotics](https://deepmind.com/blog/announcements/mujoco)
 
 ## Data Visualization
 - [Matplotlib - library for creating static, animated, and interactive visualizations in Python](https://github.com/matplotlib/matplotlib)
