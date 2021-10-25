@@ -35,18 +35,19 @@ TODO<carlo>
 - ⭐ [Grokking Deep Reinforcement Learning](https://learning.oreilly.com/library/view/grokking-deep-reinforcement/9781617295454/)
   - [Github Codes](https://github.com/mimoralea/gdrl)
 - [A Generalized Reinforcement-Learning Model: Convergence and Applications by Littman and Szepesvari (1996)](https://static.us.edusercontent.com/files/XM4ZB7BKwlb9iJtkTKv1fJ8Y)
-- ⭐ [Original DQN Paper](https://arxiv.org/pdf/1312.5602v1.pdf)
-  - [DQN Papers with code](https://paperswithcode.com/method/dqn)
 
 ### Other RL Links
 - ⭐ [Awesome Reinforcement Learning](https://github.com/aikorea/awesome-rl)
 - ⭐ [Reinforcement Learning for Fun](https://reinforcement-learning4.fun)
 - [Quora answer: Difference between V(s) and Q(s,a)](https://qr.ae/pGVcxF)
 
-
 ### ⭐ DQN (Deep Q Networks)
 I like DQN, so it has its own section.
+- [2013 DQN Paper](https://arxiv.org/pdf/1312.5602v1.pdf)
+  - [DQN Papers with code](https://paperswithcode.com/method/dqn)
+  - [2015 paper TODO add here]()
 - [Reinforcement Learning Explained Visually (Part 5): Deep Q Networks, step-by-step](https://towardsdatascience.com/reinforcement-learning-explained-visually-part-5-deep-q-networks-step-by-step-5a5317197f4b)
+
 
 ### ⭐ Open Ended Learning
 - [DeepMind- Open-Ended Learning Leads to Generally Capable Agents](https://deepmind.com/research/publications/2021/open-ended-learning-leads-to-generally-capable-agents)
