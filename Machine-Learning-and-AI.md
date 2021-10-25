@@ -51,6 +51,11 @@ TODO<carlo>
   - [Deep Learning for Codes with fastai and PyTorch - course](https://course.fast.ai/)
   - [The fastai book - Jupyter notebooks](https://github.com/fastai/fastbook)
 
+### DQN (Deep Q Networks)
+I like DQN, so it has its own section.
+- ⭐ [Reinforcement Learning Explained Visually (Part 5): Deep Q Networks, step-by-step](https://towardsdatascience.com/reinforcement-learning-explained-visually-part-5-deep-q-networks-step-by-step-5a5317197f4b)
+
+### DQN (Deep Q Networks)
 ### Neural Network Notes
 - [Deep Learning Vs Neural Networks – What’s The Difference?](https://bernardmarr.com/deep-learning-vs-neural-networks-whats-the-difference/)
 - [Neural Networks Playlist from StatQuest](https://www.youtube.com/watch?v=CqOfi41LfDw&list=PLblh5JKOoLUIxGDQs4LFFD--41Vzf-ME1)
