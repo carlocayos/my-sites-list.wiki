@@ -40,6 +40,10 @@ TODO<carlo>
 - ⭐ [Awesome Reinforcement Learning](https://github.com/aikorea/awesome-rl)
 - ⭐ [Reinforcement Learning for Fun](https://reinforcement-learning4.fun)
 - [Quora answer: Difference between V(s) and Q(s,a)](https://qr.ae/pGVcxF)
+- [RL Environment list](https://github.com/clvrai/awesome-rl-envs)
+- [RL Environment zoo](https://github.com/tshrjn/env-zoo)
+- [Awesome Deep RL](https://github.com/kengz/awesome-deep-rl)
+
 
 ### ⭐ DQN (Deep Q Networks)
 I like DQN, so it has its own section.
