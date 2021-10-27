@@ -49,7 +49,7 @@ TODO<carlo>
 I like DQN, so it has its own section.
 - [2013 DQN Paper](https://arxiv.org/pdf/1312.5602v1.pdf)
   - [DQN Papers with code](https://paperswithcode.com/method/dqn)
-  - [2015 paper TODO add here]()
+  - [2015 DQN paper with target network](https://web.stanford.edu/class/psych209/Readings/MnihEtAlHassibis15NatureControlDeepRL.pdf)
 - [Reinforcement Learning Explained Visually (Part 5): Deep Q Networks, step-by-step](https://towardsdatascience.com/reinforcement-learning-explained-visually-part-5-deep-q-networks-step-by-step-5a5317197f4b)
 
 
