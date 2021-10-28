@@ -35,6 +35,7 @@ TODO<carlo>
 - ⭐ [Grokking Deep Reinforcement Learning](https://learning.oreilly.com/library/view/grokking-deep-reinforcement/9781617295454/)
   - [Github Codes](https://github.com/mimoralea/gdrl)
 - [A Generalized Reinforcement-Learning Model: Convergence and Applications by Littman and Szepesvari (1996)](https://static.us.edusercontent.com/files/XM4ZB7BKwlb9iJtkTKv1fJ8Y)
+- ⭐ [Deep Reinforcement Learning and the Deadly Triad](https://arxiv.org/pdf/1812.02648.pdf)
 
 ### Other RL Links
 - ⭐ [Awesome Reinforcement Learning](https://github.com/aikorea/awesome-rl)
