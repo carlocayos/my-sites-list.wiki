@@ -7,6 +7,7 @@ If you need a refresher, then start in Khan Academy then read in this order.
 ## Start with Khan Academy
 * [Linear Algebra](https://www.khanacademy.org/math/linear-algebra)
 * [Statistics and probability](https://www.khanacademy.org/math/statistics-probability)
+* [Single-variable calculus](https://www.khanacademy.org/math/ap-calculus-ab)
 * [Multivariable Calculus](https://www.khanacademy.org/math/multivariable-calculus)
 
 ## For Machine Learning
