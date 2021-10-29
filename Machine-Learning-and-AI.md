@@ -44,6 +44,8 @@ TODO<carlo>
 - [RL Environment list](https://github.com/clvrai/awesome-rl-envs)
 - [RL Environment zoo](https://github.com/tshrjn/env-zoo)
 - [Awesome Deep RL](https://github.com/kengz/awesome-deep-rl)
+- ⭐ [An Outsider's Tour of Reinforcement Learning](http://www.argmin.net/2018/06/25/outsider-rl/)
+  - [Comparison of PID (proportional–integral–derivative) controller and RL](http://www.argmin.net/2018/04/19/pid/)
 
 
 ### ⭐ DQN (Deep Q Networks)
