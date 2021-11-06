@@ -65,6 +65,12 @@ I like DQN, so it has its own section.
 Resources from DeepMind
 - [DeepMind Github Repo](https://github.com/deepmind?q=&type=&language=&sort=)
   - [DeepMind Research](https://github.com/deepmind/deepmind-research)
+
+### AlphaGo
+- [AlphaGo - The Movie]( https://www.youtube.com/watch?v=WXuK6gekU1Y&ab_channel=DeepMind)
+- [AlphaGo Paper](https://www.nature.com/articles/nature16961 )
+
+
 ## Deep Learning
 - ⭐ [Deep Learning, by Ian Goodfellow and Yoshua Bengio and Aaron Courville, MIT Press](https://www.deeplearningbook.org/)
 - ⭐ [Deep Learning with Python by Vishnu Subramanian](https://www.oreilly.com/library/view/deep-learning-with/9781788624336/df734b7c-80a6-434b-a273-62f32b0e2c34.xhtml)
