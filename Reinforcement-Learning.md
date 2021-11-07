@@ -22,7 +22,7 @@
 - [Awesome Deep RL](https://github.com/kengz/awesome-deep-rl)
 - ⭐ [An Outsider's Tour of Reinforcement Learning](http://www.argmin.net/2018/06/25/outsider-rl/)
   - [Comparison of PID (proportional–integral–derivative) controller and RL](http://www.argmin.net/2018/04/19/pid/)
-- (Exploration vs Exploitation and Decaying Epsilon](https://www.manifold.ai/exploration-vs-exploitation-in-reinforcement-learning)
+- [Exploration vs Exploitation and Decaying Epsilon](https://www.manifold.ai/exploration-vs-exploitation-in-reinforcement-learning)
 
 ## ⭐ DQN (Deep Q Networks)
 I like DQN, so it has its own section.
