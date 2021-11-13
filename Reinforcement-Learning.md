@@ -45,3 +45,10 @@ Resources from DeepMind
 ## AlphaGo
 - [AlphaGo - The Movie]( https://www.youtube.com/watch?v=WXuK6gekU1Y&ab_channel=DeepMind)
 - [AlphaGo Paper](https://www.nature.com/articles/nature16961 )
+
+## Ray's RLlib
+- [What is Ray - API list including RLlib](https://docs.ray.io/en/latest/index.html)
+- [RLlib: Scalable Reinforcement Learning](https://docs.ray.io/en/latest/rllib.html)
+- [RLlib examples](https://docs.ray.io/en/latest/rllib-examples.html?highlight=gfootball#community-examples)
+- [Hands-on Reinforcement Learning with Ray’s RLlib](https://www.anyscale.com/events/2021/06/24/hands-on-reinforcement-learning-with-rays-rllib)
+  -[Github Hands-on RL with RLlib](https://github.com/sven1977/rllib_tutorials)
