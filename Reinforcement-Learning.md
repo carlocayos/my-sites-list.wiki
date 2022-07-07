@@ -62,4 +62,4 @@ Resources from DeepMind
 - [RLlib: Scalable Reinforcement Learning](https://docs.ray.io/en/latest/rllib.html)
 - [RLlib examples](https://docs.ray.io/en/latest/rllib-examples.html?highlight=gfootball#community-examples)
 - [Hands-on Reinforcement Learning with Ray’s RLlib](https://www.anyscale.com/events/2021/06/24/hands-on-reinforcement-learning-with-rays-rllib)
-  -[Github Hands-on RL with RLlib](https://github.com/sven1977/rllib_tutorials)
+- [Github Hands-on RL with RLlib](https://github.com/sven1977/rllib_tutorials)
