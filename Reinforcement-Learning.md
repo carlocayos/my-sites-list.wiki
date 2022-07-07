@@ -16,6 +16,9 @@
   - [Udacity: Intro to Deep Learning with PyTorch](https://www.udacity.com/course/deep-learning-pytorch--ud188)
   - [PyTorch in 60min](https://pytorch.org/tutorials/beginner/deep_learning_60min_blitz.html)
 
+## ⭐ The Best Tools for Reinforcement Learning in Python You Actually Want to Try - 2022
+- [The Best Tools for Reinforcement Learning in Python You Actually Want to Try](https://neptune.ai/blog/the-best-tools-for-reinforcement-learning-in-python)
+
 ## Books and Papers
 - ⭐ [Reinforcement Learning by Sutton and Barto](http://www.incompleteideas.net/book/the-book-2nd.html)
   - This is "The" RL bible, read it at least 3 times.
