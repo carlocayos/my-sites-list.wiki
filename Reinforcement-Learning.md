@@ -6,6 +6,13 @@
 - ⭐ [Tutorial: Introduction to Reinforcement Learning with Function Approximation - Rich Sutton](https://www.youtube.com/watch?v=Fsh1qMTg1xI)
 - [Georgia Tech CS7642 Reinforcement Learning](https://omscs.gatech.edu/cs-7642-reinforcement-learning-course-videos)
 
+## Hugging Face
+- ⭐ [Hugging Face Deep RL Class](https://github.com/huggingface/deep-rl-class)
+- Prerequisites:
+> [Udacity: Introduction to Python](https://www.udacity.com/course/introduction-to-python--ud1110)
+> [Udacity: Intro to Deep Learning with PyTorch](https://www.udacity.com/course/deep-learning-pytorch--ud188)
+> [PyTorch in 60min](https://pytorch.org/tutorials/beginner/deep_learning_60min_blitz.html)
+
 ## Books and Papers
 - ⭐ [Reinforcement Learning by Sutton and Barto](http://www.incompleteideas.net/book/the-book-2nd.html)
   - This is "The" RL bible, read it at least 3 times.
