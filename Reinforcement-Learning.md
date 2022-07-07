@@ -6,6 +6,9 @@
 - ⭐ [Tutorial: Introduction to Reinforcement Learning with Function Approximation - Rich Sutton](https://www.youtube.com/watch?v=Fsh1qMTg1xI)
 - [Georgia Tech CS7642 Reinforcement Learning](https://omscs.gatech.edu/cs-7642-reinforcement-learning-course-videos)
 
+## ⭐ Andrej Karpathy RL Learning path
+- https://karpathy.github.io/2016/05/31/rl/
+
 ## Hugging Face
 - ⭐ [Hugging Face Deep RL Class](https://github.com/huggingface/deep-rl-class)
 - Prerequisites:
