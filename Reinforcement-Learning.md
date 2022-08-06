@@ -3,6 +3,7 @@
 ## Online Lectures
 - ⭐ [David Silver Introduction to Reinforcement Learning](https://www.youtube.com/playlist?list=PLqYmG7hTraZDM-OYHWgPebj2MfCFzFObQ)
 - ⭐ [DeepMind Reinforcement Learning Series 2021](https://deepmind.com/learning-resources/reinforcement-learning-series-2021)
+- ⭐ [OpenAI Spinning Up in Deep RL!](https://spinningup.openai.com/en/latest/)
 - ⭐ [Tutorial: Introduction to Reinforcement Learning with Function Approximation - Rich Sutton](https://www.youtube.com/watch?v=Fsh1qMTg1xI)
 - [Georgia Tech CS7642 Reinforcement Learning](https://omscs.gatech.edu/cs-7642-reinforcement-learning-course-videos)
 
