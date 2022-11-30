@@ -17,6 +17,9 @@
   - [Udacity: Intro to Deep Learning with PyTorch](https://www.udacity.com/course/deep-learning-pytorch--ud188)
   - [PyTorch in 60min](https://pytorch.org/tutorials/beginner/deep_learning_60min_blitz.html)
 
+## Stable Baselines 3
+- ⭐ [Stable Baselines 3 Documentation](https://stable-baselines3.readthedocs.io/en/master/guide/quickstart.html)
+
 ## ⭐ The Best Tools for Reinforcement Learning in Python You Actually Want to Try - 2022
 - [The Best Tools for Reinforcement Learning in Python You Actually Want to Try](https://neptune.ai/blog/the-best-tools-for-reinforcement-learning-in-python)
 
