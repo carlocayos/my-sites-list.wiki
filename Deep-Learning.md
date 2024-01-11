@@ -1,4 +1,5 @@
 # Deep Learning
+- ⭐ [https://d2l.ai/](Dive Into Deep Learning - D2L.ai: Interactive Deep Learning Book with Multi-Framework Code, Math, and Discussions)
 - ⭐ [Deep Learning, by Ian Goodfellow and Yoshua Bengio and Aaron Courville, MIT Press](https://www.deeplearningbook.org/)
 - ⭐ [Deep Learning with Python by Vishnu Subramanian](https://www.oreilly.com/library/view/deep-learning-with/9781788624336/df734b7c-80a6-434b-a273-62f32b0e2c34.xhtml)
 - ⭐ [fastai](https://www.fast.ai/)
