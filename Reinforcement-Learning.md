@@ -5,6 +5,7 @@
 - ⭐ [DeepMind Reinforcement Learning Series 2021](https://deepmind.com/learning-resources/reinforcement-learning-series-2021)
 - ⭐ [OpenAI Spinning Up in Deep RL!](https://spinningup.openai.com/en/latest/)
 - ⭐ [Tutorial: Introduction to Reinforcement Learning with Function Approximation - Rich Sutton](https://www.youtube.com/watch?v=Fsh1qMTg1xI)
+- ⭐ [Introduction to RL by Tim Miller](https://gibberblot.github.io/rl-notes/intro.html)
 - [Georgia Tech CS7642 Reinforcement Learning](https://omscs.gatech.edu/cs-7642-reinforcement-learning-course-videos)
 
 ## ⭐ Andrej Karpathy RL Learning path
