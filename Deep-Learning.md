@@ -7,6 +7,9 @@
   - [Fast AI Docs](https://docs.fast.ai/)
   - [The fastai book - Jupyter notebooks](https://github.com/fastai/fastbook)
 
+- ⭐ Machine Learning with Python and Scikit-Learn (book)
+- ⭐ Make Your Own Neural Network (kindle ebook)
+
 ## Neural Network Notes
 - [Deep Learning Vs Neural Networks – What’s The Difference?](https://bernardmarr.com/deep-learning-vs-neural-networks-whats-the-difference/)
 - [Neural Networks Playlist from StatQuest](https://www.youtube.com/watch?v=CqOfi41LfDw&list=PLblh5JKOoLUIxGDQs4LFFD--41Vzf-ME1)
